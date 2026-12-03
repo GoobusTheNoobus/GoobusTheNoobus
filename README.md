@@ -19,3 +19,8 @@ I love minimalism (yum) and keep my code simple and readable.
 - **Tools:** Git, Github, Linux, VSCode, CLion, PyCharm, Vim/NeoVim, Vite, Astro, Vue, ExcaliburJS
 
 I'm still learning, these technologies are just the ones I have at least a bit of experience with.
+
+## Socials
+<a href="https://discord.com/users/1132048065675669595">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+</a>
