@@ -15,7 +15,7 @@ I love minimalism (yum) and keep my code simple and readable.
 - **Philippians 4:13** *"I can do all things through him who strengthens me."*
 
 ## Technology Stack
-- **Languages:** C++, Python, HTML/CSS/TypeScript, Java, C#, C and Assembly (A bit)
+- **Languages:** C++, Python, HTML/CSS/TypeScript, Java, C#, C, Rust
 - **Tools:** Git, Github, Linux, VSCode, CLion, PyCharm, Vim/NeoVim, Vite, Astro, Vue, ExcaliburJS
 
 I'm still learning, these technologies are just the ones I have at least a bit of experience with.
